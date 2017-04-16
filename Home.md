@@ -1,4 +1,6 @@
- A project developed by Team 8 - Fourier Fencing Systems
+# Development of a Wireless Fencing System
+ 
+A project developed by Team 8 - Fourier Fencing Systems
 
 This team consists of the following members:
 
